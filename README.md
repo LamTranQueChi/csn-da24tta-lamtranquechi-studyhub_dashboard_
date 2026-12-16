@@ -4,7 +4,7 @@ TÌM HIỂU VỀ JAVASCRIPT DOM VÀ XÂY DỰNG TRANG DASHBOARD HỌC TẬP
 
 Website hỗ trợ sinh viên theo dõi và quản lý các hoạt động học tập.
 
-\---
+---
 
 ## Mục lục
 
@@ -522,15 +522,16 @@ Tỷ lệ chuyên cần = (Tổng số buổi đã kết thúc - Số buổi v�
 7. Thử chỉnh sửa số buổi vắng và kiểm tra kết quả.
 8. Thử chuyển đổi giao diện sáng/tối và ngôn ngữ Việt/Anh.
 
-\---
+---
 
-\---
+---
 
 ## THÔNG TIN THỰC HIỆN ĐỒ ÁN
 
 **SINH VIÊN THỰC HIỆN**
 
 Lâm Trần Quế Chi  
+Mã số sinh viên: 110124012
 Lớp: DA24TTA
 
 **GIẢNG VIÊN HƯỚNG DẪN**
