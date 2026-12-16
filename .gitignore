@@ -1,0 +1,13 @@
+scr/backend/node_modules/
+scr/backend/.env
+scr/backend/data/*.sqlite
+scr/backend/data/*.sqlite-shm
+scr/backend/data/*.sqlite-wal
+.DS_Store
+
+# Local SQLite databases and backups (keep the SQL seed file tracked)
+scr/backend/data/*.db
+scr/backend/data/*.db-*
+scr/backend/data/*.sqlite
+scr/backend/data/*.sqlite-*
+scr/backend/data/*backup*.sqlite
